@@ -18,6 +18,12 @@ I'm a 14-year-old coder currently learning and growing at **J-Coders Academy**. 
 - **HTML**
 - **CSS**
 - **JavaScript**
+- **NodeJS**
+- **Python**
+- **React**
+- **C#**
+- **SQL**
+- **Java**
 
 I love creating websites and learning new things every day. Always looking forward to collaborating and improving my skills!
 
